@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANOME STORE</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%2300f'/%3E%3Cstop offset='100%25' stop-color='%23f00'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='200' height='200' rx='40' fill='black'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='80' font-family='Arial' fill='url(%23g)'%3EAN%3C/text%3E%3C/svg%3E" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: radial-gradient(circle at top, #020617, #000);
+      color: #e5e7eb;
+    }
+    header {
+      background: radial-gradient(circle at center, #020617, #000);
+      padding: 35px;
+      text-align: center;
+      box-shadow: inset 0 0 60px rgba(59,130,246,0.6), inset 0 0 60px rgba(239,68,68,0.6);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 38px;
+      letter-spacing: 4px;
+      background: linear-gradient(90deg, #3b82f6, #ef4444);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 25px rgba(59,130,246,0.9), 0 0 25px rgba(239,68,68,0.9);
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      background: #020617;
+      padding: 12px;
+      border-bottom: 1px solid #1e293b;
+    }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #38bdf8; }
+    .container {
+      padding: 25px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background: #1e293b;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 15px;
+      color: #38bdf8;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.6);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 40px rgba(56,189,248,0.35);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .card h3 { margin: 12px 0 6px; }
+    .desc { font-size: 14px; color: #9ca3af; }
+    .price { color: #22c55e; font-weight: bold; margin-top: 6px; }
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 11px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #2563eb, #ef4444);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(239,68,68,0.4);
+    }
+    button:hover { opacity: 0.9; }
+    footer {
+      text-align: center;
+      padding: 18px;
+      background: #020617;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #9ca3af;
+    }
+  /* SPLASH SCREEN */
+    #splash {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle, #020617, #000);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 9999;
+      animation: fadeOut 1s ease forwards;
+      animation-delay: 2.2s;
+    }
+    #splash h1 {
+      font-size: 48px;
+      letter-spacing: 4px;
+      background: linear-gradient(90deg, #3b82f6, #ef4444);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 30px rgba(59,130,246,.9), 0 0 30px rgba(239,68,68,.9);
+    }
+    #splash p {
+      margin-top: 10px;
+      color: #93c5fd;
+      text-shadow: 0 0 10px #ef4444;
+    }
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+  </style>
+</head>
+<body><div id="splash">
+  <h1>ANOME STORE</h1>
+  <p>Loading...</p>
+</div><header>
+  <div style="font-size:60px; font-weight:900; margin-bottom:10px; background:linear-gradient(90deg,#3b82f6,#ef4444); -webkit-background-clip:text; -webkit-text-fill-color:transparent; text-shadow:0 0 30px rgba(59,130,246,.9),0 0 30px rgba(239,68,68,.9);">ANOME</div>
+  <h1>ANOME STORE</h1>
+  <p style="color:#93c5fd; text-shadow:0 0 10px #ef4444;">Jual Apa Aja • Aman • Cepat</p>
+</header><nav>
+  <a href="#">Beranda</a>
+  <a href="#produk">Produk</a>
+  <a href="#kontak">Kontak</a>
+</nav><div class="container" id="produk">
+  <h2>Produk ANOME STORE</h2><span class="badge">Produk Digital</span>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Akun Premium</h3>
+      <p class="desc">Akun siap pakai, proses cepat & aman.</p>
+      <p class="price">Rp 25.000</p>
+      <button onclick="beli('Akun Premium')">Beli</button>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Top Up Game</h3>
+      <p class="desc">Top up berbagai game, auto / manual.</p>
+      <p class="price">Mulai Rp 10.000</p>
+      <button onclick="beli('Top Up Game')">Beli</button>
+    </div>
+  </div>  <br>
+  <span class="badge">Produk Fisik</span>
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Merch Custom</h3>
+      <p class="desc">Kaos, stiker, dan item custom.</p>
+      <p class="price">Mulai Rp 50.000</p>
+      <button onclick="beli('Merch Custom')">Beli</button>
+    </div>
+  </div>  <br>
+  <span class="badge">Jasa</span>
+  <div class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Jasa Digital</h3>
+      <p class="desc">Edit, setup, bantuan online.</p>
+      <p class="price">Nego</p>
+      <button onclick="beli('Jasa Digital')">Beli</button>
+    </div>
+  </div>
+</div><div class="container" id="kontak">
+  <h2>Kontak</h2>
+  <p>Order via WhatsApp:</p>
+  <button onclick="wa()">Chat WhatsApp</button>
+</div><footer>
+  © 2025 ANOME STORE. All rights reserved.
+</footer><script>
+  function beli(nama) {
+    alert('Kamu memilih ' + nama + '. Lanjutkan order via WhatsApp.');
+    wa(nama);
+  }
+  function wa(produk = '') {
+    const no = '628985471588'; // ganti nomor WA
+    const msg = encodeURIComponent('Halo, saya mau beli ' + produk);
+    window.open('https://wa.me/' + no + '?text=' + msg, '_blank');
+  }
+</script></body>
+</html>0
